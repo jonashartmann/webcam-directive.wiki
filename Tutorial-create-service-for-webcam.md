@@ -112,6 +112,7 @@ Create a Controller WebcamController and puts in the your index.html
         
         vm.showweb = false;
         vm.webcam = WebcamService.webcam;
+        //override function for be call when capture is finalized
         vm.webcam.success = function(image, type) {
             vm.photo = image;
             vm.fotoContentType = type;
