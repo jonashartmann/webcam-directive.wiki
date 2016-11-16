@@ -1,7 +1,7 @@
 ## 1. Service
 
 Create a Service and puts in the your index.html
-```
+```js
 (function (){
     'use Strict'
     angular
@@ -97,7 +97,7 @@ Create a Service and puts in the your index.html
 
 ## 2. Controller
 Create a Controller WebcamController and puts in the your index.html
-```
+```js
 (function() {
     'use strict';
 
@@ -130,11 +130,11 @@ Create a Controller WebcamController and puts in the your index.html
 Puts this code part in the your html
 
 show captured image
-```
+```html
 <img data-ng-src="{{'data:' + vm.fotoContentType + ';base64,' + vm.photo}}" style="max-height: 100px;" ng-if="vm.photo"/>
 ```
 show webcam component
-```
+```html
     <div id="webcam" ng-if="vm.showweb">
                     <webcam channel="vm.webcam.channel"
                             on-streaming="vm.webcam.onSuccess()"
