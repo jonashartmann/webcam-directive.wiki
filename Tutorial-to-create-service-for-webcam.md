@@ -1,6 +1,6 @@
 ## 1. Service
 
-Create a Service and puts in the your index.html
+Create a Service
 ```js
 (function (){
     'use Strict'
@@ -96,7 +96,7 @@ Create a Service and puts in the your index.html
 ```
 
 ## 2. Controller
-Create a Controller WebcamController and puts in the your index.html
+Create a Controller
 ```js
 (function() {
     'use strict';
@@ -126,14 +126,14 @@ Create a Controller WebcamController and puts in the your index.html
     }
 })();
 ```
-## 3. View html
-Puts this code part in the your html
+## 3. Activate Webcam
+Use the following code snippets in your HTML
 
-show captured image
+### Show captured image
 ```html
 <img data-ng-src="{{'data:' + vm.fotoContentType + ';base64,' + vm.photo}}" style="max-height: 100px;" ng-if="vm.photo"/>
 ```
-show webcam component
+### Show webcam component
 ```html
     <div id="webcam" ng-if="vm.showweb">
                     <webcam channel="vm.webcam.channel"
