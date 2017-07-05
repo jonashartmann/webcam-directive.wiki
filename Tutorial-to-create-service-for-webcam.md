@@ -107,7 +107,7 @@ Create a Controller
 
     WebcamController.$inject = ['WebcamService'];
 
-    function PacienteDialogController (WebcamService) {
+    function WebcamController (WebcamService) {
         var vm = this;
         
         vm.showweb = false;
