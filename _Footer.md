@@ -1,0 +1,1 @@
+In Google Chrome 71, With this code i cant's acces to the web cam. Somebody know what could i do or what i could atach to the code
